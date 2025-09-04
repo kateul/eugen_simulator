@@ -1,0 +1,16 @@
+.idea/
+
+.venv/
+.env/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+data/*
+!data/.gitkeep
+
+model/*
+!model/.gitkeep
